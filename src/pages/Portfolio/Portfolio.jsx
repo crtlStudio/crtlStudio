@@ -79,7 +79,7 @@ const projects = [
   },
   {
     id: 'tdf',
-    playStore: 'soon', // quando a app estiver publicada, troca por 'https://play.google.com/store/apps/details?id=...'
+    playStore:'https://play.google.com/store/apps/details?id=pt.crtlstudio.tdf&hl=pt_PT',
     title: 'Tás de Folga?',
     category: 'Apps',
     type: 'phone',
