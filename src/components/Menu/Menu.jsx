@@ -13,9 +13,19 @@ export default function Menu() {
   return (
     <div className={styles.Container}>
       <div className={styles.menuContainer}>
-        <Link to="/" className={styles.Logo} onClick={close} aria-label="Ir para a página inicial">
-          <img src={logo} alt="Logo" className={styles.LogoImage} />
-        </Link>
+        <div className={styles.brand}>
+          <Link to="/" className={styles.Logo} onClick={close} aria-label="Ir para a página inicial">
+            <img src={logo} alt="Logo" className={styles.LogoImage} />
+          </Link>
+          <a
+            href="https://www.zaask.pt/user/geralcrtlstudio"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.badge}
+          >
+            <img src="https://www.zaask.pt/widget?user=1099938&widget=pro-findme" alt="Encontre-nos no Zaask" />
+          </a>
+        </div>
 
         <button
           className={`${styles.burger} ${open ? styles.burgerOpen : ''}`}

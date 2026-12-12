@@ -20,6 +20,14 @@ export default function Footer() {
       <div className={styles.inner}>
         <div className={styles.brand}>
           <img src={logo} alt="crtlStudio" className={styles.logo} />
+          <a
+            href="https://www.zaask.pt/user/geralcrtlstudio"
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ display: 'block', marginBottom: '1rem' }}
+          >
+            <img src="https://www.zaask.pt/widget?user=1099938&widget=pro-findme" alt="Encontre-nos no Zaask" />
+          </a>
           <p>Sites e apps que trazem clientes a pequenos negócios.</p>
           <a
             href={LINKEDIN}

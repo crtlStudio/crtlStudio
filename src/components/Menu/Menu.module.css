@@ -14,11 +14,21 @@
     padding: 0px 20px;
 }
 
+.brand{
+
+    margin-left: 70px;
+}
+
 .Logo{
 
     display: block;
     width: 220px;
-    margin-left: 70px;
+}
+
+.badge{
+
+    display: block;
+    margin-top: 8px;
 }
 
 .LogoImage{
@@ -201,11 +211,17 @@
 
   .ctaText { color: rgba(255, 255, 255, 0.65); }
 
-  .Logo {
+  .brand {
     order: 2;
-    width: 110px;
     margin: 0;
   }
+
+  .Logo {
+    width: 110px;
+  }
+
+  /* Barra mobile é demasiado baixa para o badge; fica só no footer */
+  .badge { display: none; }
 
   .LogoImage {
     display: block;
