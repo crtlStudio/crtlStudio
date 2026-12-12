@@ -26,7 +26,7 @@ export default function Footer() {
             rel="noopener noreferrer"
             style={{ display: 'block', marginBottom: '1rem' }}
           >
-            <img src="https://www.zaask.pt/widget?user=1099938&widget=pro-findme" alt="Encontre-nos no Zaask" />
+            <img src="https://www.zaask.pt/widget?user=1099938&widget=review" alt="Avaliações no Zaask" />
           </a>
           <p>Sites e apps que trazem clientes a pequenos negócios.</p>
           <a
